@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.QuranPedia" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/bg_light</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_muted</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+
+    <style name="Theme.QuranPedia.Geo" parent="Theme.QuranPedia">
+        <item name="android:windowBackground">@drawable/bg_geo_gradient</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/geo_deep_start</item>
+        <item name="android:navigationBarColor">@color/geo_deep_end</item>
+    </style>
+
+    <style name="Theme.QuranPedia.Clean" parent="Theme.QuranPedia" />
+
+    <style name="Theme.QuranPedia.Dark" parent="Theme.QuranPedia">
+        <item name="android:windowBackground">@color/theme_dark_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/theme_dark_text</item>
+        <item name="android:textColorSecondary">@color/theme_dark_muted</item>
+    </style>
+
+    <style name="Theme.QuranPedia.Sepia" parent="Theme.QuranPedia">
+        <item name="android:windowBackground">@color/theme_sepia_bg</item>
+        <item name="android:textColorPrimary">@color/theme_sepia_text</item>
+        <item name="android:textColorSecondary">@color/theme_sepia_muted</item>
+    </style>
+
+    <style name="QpCard">
+        <item name="android:background">@drawable/bg_card_white</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+    <style name="QpPillButton">
+        <item name="android:background">@drawable/bg_pill_cta</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingLeft">20dp</item>
+        <item name="android:paddingRight">20dp</item>
+    </style>
+
+    <style name="QpSectionTitle">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+
+    <style name="QpBody">
+        <item name="android:textColor">@color/text_muted</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+    </style>
+</resources>

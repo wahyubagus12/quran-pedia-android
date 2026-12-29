@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:startColor="@color/geo_deep_start" android:endColor="@color/geo_deep_end"
+                android:angle="270" android:type="linear" />
+        </shape>
+    </item>
+    <item android:tileMode="repeat" android:gravity="fill">
+        <vector xmlns:android="http://schemas.android.com/apk/res/android"
+            android:width="96dp" android:height="96dp"
+            android:viewportWidth="96" android:viewportHeight="96">
+            <path android:pathData="M48,4 L92,48 L48,92 L4,48 Z"
+                android:strokeColor="@color/geo_pattern" android:strokeWidth="1.2" android:fillColor="#00000000" />
+            <path android:pathData="M48,22 L74,48 L48,74 L22,48 Z"
+                android:strokeColor="@color/geo_pattern" android:strokeWidth="1" android:fillColor="#00000000" />
+            <path android:pathData="M0,48 L24,48 M72,48 L96,48 M48,0 L48,24 M48,72 L48,96"
+                android:strokeColor="@color/geo_pattern" android:strokeWidth="1" android:fillColor="#00000000" />
+            <path android:pathData="M48,40 L56,48 L48,56 L40,48 Z"
+                android:fillColor="#00000000" android:strokeColor="@color/geo_pattern" android:strokeWidth="1" />
+        </vector>
+    </item>
+</layer-list>

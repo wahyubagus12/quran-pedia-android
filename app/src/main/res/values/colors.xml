@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="geo_deep_start">#0E5A53</color>
+    <color name="geo_deep_end">#0B413C</color>
+    <color name="geo_pattern">#1B746C</color>
+    <color name="geo_card">#0A3834</color>
+
+    <color name="bg_light">#F4F7F5</color>
+    <color name="card_solid">#FFFFFF</color>
+    <color name="card_border">#DAE6DF</color>
+    <color name="primary">#0B6B46</color>
+    <color name="cta">#0A5F3E</color>
+    <color name="switch_on">#17A34A</color>
+    <color name="text_primary">#11241C</color>
+    <color name="text_muted">#556B61</color>
+    <color name="divider">#E3ECE6</color>
+
+    <color name="badge_orange">#E8792B</color>
+    <color name="badge_blue">#2F6FBF</color>
+    <color name="badge_coral">#D95B4A</color>
+    <color name="badge_purple">#7A4FB5</color>
+    <color name="badge_emerald">#0B6B46</color>
+
+    <color name="theme_dark_bg">#0A1612</color>
+    <color name="theme_dark_card">#10241D</color>
+    <color name="theme_dark_text">#E3EFE8</color>
+    <color name="theme_dark_muted">#8FA79B</color>
+    <color name="theme_sepia_bg">#F5EFE2</color>
+    <color name="theme_sepia_card">#FFFBF0</color>
+    <color name="theme_sepia_text">#2E2415</color>
+    <color name="theme_sepia_muted">#6E5F47</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="scrim">#E60B413C</color>
+    <color name="highlight_green">#B7E4C7</color>
+</resources>

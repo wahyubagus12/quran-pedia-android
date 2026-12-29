@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_pad">16dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="cat_radius">18dp</dimen>
+    <dimen name="touch_min">48dp</dimen>
+    <dimen name="pill_height">56dp</dimen>
+    <dimen name="nav_height">64dp</dimen>
+    <dimen name="mini_height">64dp</dimen>
+    <dimen name="arabic_default">24sp</dimen>
+    <dimen name="latin_default">14sp</dimen>
+    <dimen name="translation_default">15sp</dimen>
+</resources>
