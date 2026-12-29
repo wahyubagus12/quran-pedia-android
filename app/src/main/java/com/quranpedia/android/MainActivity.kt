@@ -53,10 +53,11 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
     private val tabIcons = intArrayOf(R.drawable.ic_dzikir, R.drawable.ic_quran, R.drawable.ic_shalat, R.drawable.ic_settings)
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
-        prefs = Prefs(this); db = Db(this)
+        prefs = Prefs(this)
         applyTheme(prefs)
-        prefs.setLang(this, prefs.language)
+        super.onCreate(savedInstanceState)
+        db = Db(this)
+        try { prefs.setLang(this, prefs.language) } catch (e: Exception) { }
         val root = LinearLayout(this)
         root.orientation = LinearLayout.VERTICAL
         root.setBackgroundColor(bgColor())
@@ -83,13 +84,10 @@ class MainActivity : AppCompatActivity(), SensorEventListener {
             v.setPadding(0, insets.systemWindowInsetTop, 0, insets.systemWindowInsetBottom)
             insets
         }
-        window.decorView.setOnApplyWindowInsetsListener { v, insets ->
-            v.setPadding(0, insets.systemWindowInsetTop, 0, insets.systemWindowInsetBottom)
-            insets
-        }
+
 
         val startTab = intent.getIntExtra("tab", 0)
-        selectTab(startTab.coerceIn(0, 3))
+        try { selectTab(startTab.coerceIn(0, 3)) } catch (e: Exception) { Toast.makeText(this, "Init error: ${e.message}", Toast.LENGTH_LONG).show() }
         if (!prefs.onboardingDone) {
             try { startActivity(Intent(this, OnboardingActivity::class.java)) } catch (e: Exception) { }
         }
