@@ -25,7 +25,7 @@ jobs:
           packages: 'platform-tools'
 
       - name: Fetch verified Qur'an data
-        run: echo "Skip fetch_quran_data: assets already bundled"
+        run: echo "Skip fetch_quran_data"
 
       - name: Build debug APK
         run: ./gradlew assembleDebug --no-daemon
