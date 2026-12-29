@@ -52,10 +52,6 @@ class ToolsActivity : AppCompatActivity() {
         scroll.addView(box)
         root.addView(scroll)
         setContentView(root)
-        window.decorView.setOnApplyWindowInsetsListener { v, insets ->
-            v.setPadding(Ui.dp(this, 16), insets.systemWindowInsetTop + Ui.dp(this, 12), Ui.dp(this, 16), insets.systemWindowInsetBottom + Ui.dp(this, 8))
-            insets
-        }
         when (kind) {
             "doa" -> buildDoa(box)
             "khatam" -> buildKhatam(box)

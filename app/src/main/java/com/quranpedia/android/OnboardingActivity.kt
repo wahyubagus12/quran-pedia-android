@@ -14,9 +14,9 @@ class OnboardingActivity : AppCompatActivity() {
     private lateinit var prefs: Prefs
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
         prefs = Prefs(this)
         applyTheme(prefs)
+        super.onCreate(savedInstanceState)
         val root = LinearLayout(this)
         root.orientation = LinearLayout.VERTICAL
         root.setBackgroundColor(Ui.color(this, R.color.geo_deep_start))
@@ -90,10 +90,6 @@ class OnboardingActivity : AppCompatActivity() {
         }
         root.addView(cont)
         setContentView(root)
-        window.decorView.setOnApplyWindowInsetsListener { v, insets ->
-            v.setPadding(Ui.dp(this, 16), insets.systemWindowInsetTop + Ui.dp(this, 16), Ui.dp(this, 16), insets.systemWindowInsetBottom + Ui.dp(this, 8))
-            insets
-        }
     }
 
     private fun switchRow(title: String, subtitle: String, checked: Boolean, onChange: (Boolean) -> Unit): LinearLayout {

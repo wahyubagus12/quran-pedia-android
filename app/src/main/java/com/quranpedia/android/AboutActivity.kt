@@ -78,12 +78,6 @@ class AboutActivity : AppCompatActivity() {
         scroll.addView(content)
         root.addView(scroll)
         setContentView(root)
-        window.decorView.setOnApplyWindowInsetsListener { v, insets ->
-            val top = insets.systemWindowInsetTop
-            val bottom = insets.systemWindowInsetBottom
-            v.setPadding(Ui.dp(this, 16), top + Ui.dp(this, 16), Ui.dp(this, 16), bottom + Ui.dp(this, 8))
-            insets
-        }
     }
 
     private fun applyTheme(prefs: Prefs) {

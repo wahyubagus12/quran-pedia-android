@@ -25,9 +25,9 @@ class SearchActivity : AppCompatActivity() {
     private lateinit var empty: android.widget.TextView
 
     override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
         prefs = Prefs(this)
         applyTheme(prefs)
+        super.onCreate(savedInstanceState)
         val root = LinearLayout(this)
         root.orientation = LinearLayout.VERTICAL
         root.setBackgroundColor(Ui.color(this, R.color.bg_light))
@@ -69,10 +69,6 @@ class SearchActivity : AppCompatActivity() {
         root.addView(scroll)
 
         setContentView(root)
-        window.decorView.setOnApplyWindowInsetsListener { v, insets ->
-            v.setPadding(Ui.dp(this, 16), insets.systemWindowInsetTop + Ui.dp(this, 12), Ui.dp(this, 16), insets.systemWindowInsetBottom + Ui.dp(this, 8))
-            insets
-        }
 
         input.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) { }

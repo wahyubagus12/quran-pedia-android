@@ -125,11 +125,6 @@ class ReaderActivity : AppCompatActivity() {
 
         if (prefs.keepScreenOn) window.addFlags(android.view.WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         setContentView(root)
-        window.decorView.setOnApplyWindowInsetsListener { v, insets ->
-            val pad = v.paddingLeft
-            v.setPadding(pad, insets.systemWindowInsetTop, pad, insets.systemWindowInsetBottom)
-            insets
-        }
         rebuildContent()
         scroll.post {
             try {
